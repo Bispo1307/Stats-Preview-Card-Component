@@ -1,0 +1,152 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lexend+Deca:wght@100..900&display=swap");
+
+:root {
+  --primary-navy-950: hsl(233, 47%, 7%);
+  --primary-blue-950: hsl(244, 37%, 16%);
+  --primary-purple-500: #aa5cdb;
+
+  --neutral-white: hsl(0, 0%, 100%);
+  --neutral-gray: hsl(245, 15%, 70%);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  min-height: 100dvh;
+  background-color: var(--primary-navy-950);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  width: 100%;
+  max-width: 1100px;
+  height: auto;
+  background-color: var(--primary-blue-950);
+  display: flex;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.description {
+  width: 55%;
+  padding: 80px 60px;
+  display: flex;
+  flex-direction: column;
+}
+
+.description h1 {
+  font-size: 44px;
+  font-weight: 700;
+  font-family: "Inter", sans-serif;
+  color: var(--neutral-white);
+}
+
+.description h1 span {
+  color: var(--primary-purple-500);
+}
+
+.description p {
+  max-width: 400px;
+  margin: 30px 0 60px;
+  color: var(--neutral-gray);
+  font-size: 16px;
+  font-weight: 400;
+  font-family: "Inter", sans-serif;
+}
+
+.awards {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.awards div {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.awards div strong {
+  font-size: 26px;
+  font-weight: 700;
+  font-family: "Inter", sans-serif;
+  color: var(--neutral-white);
+}
+
+.awards div span {
+  font-size: 14px;
+  font-weight: 400;
+  font-family: "Lexend Deca", sans-serif;
+  color: var(--neutral-gray);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.image {
+  width: 50%;
+  height: auto;
+}
+
+.image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+@media (max-width: 900px) {
+  .container {
+    width: 100%;
+    max-width: 330px;
+    flex-direction: column-reverse;
+  }
+
+  .image {
+    width: 100%;
+    height: auto;
+  }
+
+  .description {
+    width: 100%;
+    padding: 46px 32px;
+  }
+
+  .description h1 {
+    font-size: 28px;
+    text-align: center;
+  }
+
+  .description p {
+    max-width: 100%;
+    font-size: 15px;
+    margin: 20px 0 40px;
+    text-align: center;
+    line-height: 150%;
+  }
+
+  .awards {
+    justify-content: center;
+    flex-direction: column;
+    gap: 32px;
+  }
+
+  .awards div {
+    align-items: center;
+    gap: 8px;
+  }
+
+  .awards div strong {
+    font-size: 24px;
+  }
+
+  .awards div span {
+    font-size: 12px;
+  }
+}
